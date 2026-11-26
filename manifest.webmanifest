@@ -10,18 +10,6 @@
   "theme_color": "#2f80ff",
   "lang": "es",
   "icons": [
-        {
-      "src": "./src/icons/agenda512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./src/icons/agenda512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
     {
       "src": "./src/icons/agenda192.png",
       "sizes": "192x192",
@@ -29,10 +17,36 @@
       "purpose": "any"
     },
     {
-      "src": "./src/icons/agenda192.png",
+      "src": "./src/icons/agenda512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/icons/agenda192-maskable.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
+    },
+    {
+      "src": "./src/icons/agenda512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "./screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
     }
   ]
 }
