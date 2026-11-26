@@ -1,4 +1,4 @@
-const CACHE_NAME = 'agenda-personal-v1.1.2';
+const CACHE_NAME = 'agenda-personal-v1.1.3';
 const ASSETS = [
   './',
   './index.html',
@@ -9,9 +9,6 @@ const ASSETS = [
   './src/icons/agenda512-maskable.png',
   './src/icons/agenda192-maskable.png',
   './src/icons/agenda.svg',
-  './src/fonts/fonts.css',
-  './src/fonts/SimplySans-Book.ttf',
-  './src/fonts/SimplySans-Bold.ttf',  
   './sw.js'
 ];
 
