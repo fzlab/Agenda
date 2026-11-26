@@ -1,0 +1,38 @@
+{
+  "name": "Agenda Personal",
+  "short_name": "Agenda",
+  "description": "Agenda personal con calendario, listas y recordatorios by FZLab.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#cde7fb",
+  "theme_color": "#2f80ff",
+  "lang": "es",
+  "icons": [
+        {
+      "src": "./src/icons/agenda512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/icons/agenda512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./src/icons/agenda192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/icons/agenda192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
